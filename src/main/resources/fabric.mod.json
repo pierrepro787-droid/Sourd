@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "blind_deaf_mute",
+  "version": "${version}",
+  "name": "Blind Deaf Mute Challenge",
+  "description": "A multiplayer challenge mod with server-enforced Blind, Deaf and Mute roles.",
+  "authors": ["Pierre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.pierremontage.bdm.BlindDeafMuteMod"],
+    "client": ["fr.pierremontage.bdm.client.BlindDeafMuteClient"],
+    "voicechat": ["fr.pierremontage.bdm.voice.BdmVoicechatPlugin"]
+  },
+  "mixins": ["blind_deaf_mute.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": ">=2.5.26"
+  }
+}

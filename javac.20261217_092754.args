@@ -1,0 +1,17 @@
+-proc:none
+-d
+/tmp/claude-0/work/out
+src/main/java/fr/pierremontage/bdm/mixin/PlayerEntityRenderStateMixin.java
+src/main/java/fr/pierremontage/bdm/mixin/SoundSystemMixin.java
+src/main/java/fr/pierremontage/bdm/mixin/PlayerEntityRendererMixin.java
+src/main/java/fr/pierremontage/bdm/RoleDraw.java
+src/main/java/fr/pierremontage/bdm/Role.java
+src/main/java/fr/pierremontage/bdm/voice/ClientRole.java
+src/main/java/fr/pierremontage/bdm/voice/BdmVoicechatPlugin.java
+src/main/java/fr/pierremontage/bdm/BlindDeafMuteMod.java
+src/main/java/fr/pierremontage/bdm/RoleStore.java
+src/main/java/fr/pierremontage/bdm/client/BdmRoleHolder.java
+src/main/java/fr/pierremontage/bdm/client/BlindDeafMuteClient.java
+src/main/java/fr/pierremontage/bdm/client/render/AccessoryFeatureRenderer.java
+src/main/java/fr/pierremontage/bdm/client/render/AccessoryLibrary.java
+src/main/java/fr/pierremontage/bdm/client/render/AccessoryBox.java
